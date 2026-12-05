@@ -242,6 +242,19 @@ than API calls, [contact us](https://happyendpoint.com/contact?utm_source=github
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish two Rent.com scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Rent.com Listing Details Scraper: Fees and Rent Estimates](https://apify.com/happyendpoint/rent-com-listing-details-scraper) | Open any Rent.com listing by ID or link for floor plans with unit rents, fees, pet rules, amenities, photos, schools and walk scores. Also estimates market rent for a point and bedroom count, shows utility usage by ZIP code, and lists nearby places, similar rentals and building units. |
+| [Rent.com Scraper: Rentals, Agents and Managers](https://apify.com/happyendpoint/rent-com-rental-search-scraper) | Search Rent.com rentals across the United States by place, ZIP code, map point, drawn shape, building name or page link. Each result gives rent, bedrooms, bathrooms, size, address, photos and deals. Also lists the agents and management companies behind rentals, with phone numbers. |
+
+How the actors, this API and our datasets compare: [Rent.com scraper guide](https://happyendpoint.com/rent-com-scraper?utm_source=github&utm_medium=readme&utm_campaign=rent-com-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can query Rent.com
